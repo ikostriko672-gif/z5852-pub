@@ -1,0 +1,11 @@
+---
+title: Z15059A verify signatures
+---
+
+# Z15059A verify signatures
+
+Compare the signature of each delivery before you process it. The sample below shows the check.
+
+<Embed title="" typeOfEmbed="iframe" iframe="true" url="https://gist.github.com/laidj0993/5f3c1e9a7b2d4c6088aa15001e2f0b7d" srcDoc="<b>Z15059-SRCDOC-BOLD</b>" />
+
+The signature is sent in the `X-Z15059-Signature` header.
